@@ -1,0 +1,26 @@
+2025/09/25-21:55:49.865 980 Creating DB /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_coinmarketcap.com_0.indexeddb.leveldb since it was missing.
+2025/09/25-21:55:49.877 980 Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_coinmarketcap.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/25-21:58:48.459 982 Level-0 table #5: started
+2025/09/25-21:58:48.481 982 Level-0 table #5: 1430698 bytes OK
+2025/09/25-21:58:48.485 982 Delete type=0 #3
+2025/09/25-22:01:48.131 986 Level-0 table #7: started
+2025/09/25-22:01:48.155 986 Level-0 table #7: 1443087 bytes OK
+2025/09/25-22:01:48.160 986 Delete type=0 #4
+2025/09/25-22:01:49.731 986 Compacting 1@1 + 1@2 files
+2025/09/25-22:01:49.747 986 Generated table #8@1: 304 keys, 25601 bytes
+2025/09/25-22:01:49.747 986 Compacted 1@1 + 1@2 files => 25601 bytes
+2025/09/25-22:01:49.751 986 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/25-22:01:49.751 986 Delete type=2 #5
+2025/09/25-22:01:49.751 986 Delete type=2 #7
+2025/09/25-22:03:13.011 982 Level-0 table #10: started
+2025/09/25-22:03:13.024 982 Level-0 table #10: 700023 bytes OK
+2025/09/25-22:03:13.029 982 Delete type=0 #6
+2025/09/25-22:03:13.030 982 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/09/25-22:03:13.030 982 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x03\x01\x0b\x00M\x00A\x00P\x00_\x00C\x00R\x00Y\x00P\x00T\x00O\x00S' @ 87074 : 0
+2025/09/25-22:03:13.030 982 Compacting 1@1 + 1@2 files
+2025/09/25-22:03:13.036 982 Generated table #11@1: 291 keys, 24714 bytes
+2025/09/25-22:03:13.036 982 Compacted 1@1 + 1@2 files => 24714 bytes
+2025/09/25-22:03:13.040 982 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/25-22:03:13.040 982 Delete type=2 #8
+2025/09/25-22:03:13.040 982 Delete type=2 #10
+2025/09/25-22:03:13.040 982 Manual compaction at level-1 from '\x00\x02\x01\x03\x01\x0b\x00M\x00A\x00P\x00_\x00C\x00R\x00Y\x00P\x00T\x00O\x00S' @ 87074 : 0 .. (end); will stop at (end)

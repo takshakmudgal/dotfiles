@@ -1,0 +1,7 @@
+2025/09/26-02:06:32.151 a5c Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_lparmy.notion.site_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/26-02:06:32.151 a5c Recovering log #9
+2025/09/26-02:06:32.151 a5c Reusing old log /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_lparmy.notion.site_0.indexeddb.leveldb/000009.log 
+2025/09/26-02:06:32.263 a5a Level-0 table #15: started
+2025/09/26-02:06:32.268 a5a Level-0 table #15: 535 bytes OK
+2025/09/26-02:06:32.273 a5a Delete type=0 #9
+2025/09/26-02:06:32.273 a5a Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)

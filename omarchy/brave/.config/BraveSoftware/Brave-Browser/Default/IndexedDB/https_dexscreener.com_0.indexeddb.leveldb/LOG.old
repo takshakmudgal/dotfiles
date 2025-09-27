@@ -1,0 +1,20 @@
+2025/09/23-22:39:57.567 b52 Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_dexscreener.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/23-22:39:57.567 b52 Recovering log #11
+2025/09/23-22:39:57.567 b52 Reusing old log /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_dexscreener.com_0.indexeddb.leveldb/000011.log 
+2025/09/23-22:39:57.610 b61 Level-0 table #15: started
+2025/09/23-22:39:57.616 b61 Level-0 table #15: 6159 bytes OK
+2025/09/23-22:39:57.627 b61 Delete type=0 #11
+2025/09/23-22:39:57.627 b52 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 475 : 1
+2025/09/23-22:39:57.627 b52 Compacting 1@0 + 1@1 files
+2025/09/23-22:39:57.634 b52 Generated table #16@0: 51 keys, 3254 bytes
+2025/09/23-22:39:57.634 b52 Compacted 1@0 + 1@1 files => 3254 bytes
+2025/09/23-22:39:57.645 b52 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/23-22:39:57.645 b52 Delete type=2 #15
+2025/09/23-22:39:57.646 b54 Manual compaction at level-0 from '\x00\x08\x00\x00\x05' @ 475 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/23-23:18:30.423 b54 Compacting 1@1 + 1@2 files
+2025/09/23-23:18:30.427 b54 Generated table #17@1: 57 keys, 3634 bytes
+2025/09/23-23:18:30.427 b54 Compacted 1@1 + 1@2 files => 3634 bytes
+2025/09/23-23:18:30.431 b54 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/23-23:18:30.431 b54 Delete type=2 #9
+2025/09/23-23:18:30.431 b54 Delete type=2 #12
+2025/09/23-23:18:30.431 b54 Delete type=2 #16

@@ -1,0 +1,6 @@
+2025/09/25-04:45:14.389 980 Creating DB /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_grok.com_0.indexeddb.leveldb since it was missing.
+2025/09/25-04:45:14.396 980 Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_grok.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/25-04:45:21.090 982 Level-0 table #5: started
+2025/09/25-04:45:21.094 982 Level-0 table #5: 1254 bytes OK
+2025/09/25-04:45:21.103 982 Delete type=0 #3
+2025/09/25-04:45:21.103 982 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

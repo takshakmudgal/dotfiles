@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "campaigns": [
+    {
+      "campaignId": "2a5aa9e6-2039-4f34-8ecd-680fd5781c88",
+      "logo": {
+        "imageUrl": "f99b2712-fca7-4375-bfbf-4f5411091869/ce2010d3-9f4d-47cd-93b6-4148ad2bee0b.png",
+        "destinationUrl": "https://www.youtube.com/@CryptoWendyO",
+        "alt": "CryptoWendyO - Join Crypto Wendy Live Daily",
+        "companyName": "CryptoWendyO"
+      },
+      "wallpapers": [
+        {
+          "imageUrl": "f99b2712-fca7-4375-bfbf-4f5411091869/4407d46b-0a3c-482b-8fd3-03830c2d9e11.jpg",
+          "creativeInstanceId": "df956c5b-a637-4b06-a5ee-5a9730681be1",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          }
+        }
+      ]
+    },
+    {
+      "campaignId": "39035b94-27b3-43b6-becd-7886044b990b",
+      "logo": {
+        "imageUrl": "2a6a3a8e-3ce6-4a4c-a702-c14e26a55eaa/ec336361-2a85-45f3-ac77-882191d3fa8c.png",
+        "destinationUrl": "https://brave.com/wallet/#zcash",
+        "alt": "ZCash in Brave Wallet - Spend Unstoppable private money. Get Started",
+        "companyName": "ZCash"
+      },
+      "wallpapers": [
+        {
+          "imageUrl": "2a6a3a8e-3ce6-4a4c-a702-c14e26a55eaa/3167ef6d-6286-4c12-a003-04cd3315b702.jpg",
+          "creativeInstanceId": "e13147ce-8955-4c87-a786-dda773716e22",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          }
+        }
+      ]
+    }
+  ],
+  "campaigns2": [
+    {
+      "campaignId": "2a5aa9e6-2039-4f34-8ecd-680fd5781c88",
+      "logo": {
+        "imageUrl": "f99b2712-fca7-4375-bfbf-4f5411091869/ce2010d3-9f4d-47cd-93b6-4148ad2bee0b.png",
+        "destinationUrl": "https://www.youtube.com/@CryptoWendyO",
+        "alt": "CryptoWendyO - Join Crypto Wendy Live Daily",
+        "companyName": "CryptoWendyO"
+      },
+      "wallpapers": [
+        {
+          "imageUrl": "f99b2712-fca7-4375-bfbf-4f5411091869/4407d46b-0a3c-482b-8fd3-03830c2d9e11.jpg",
+          "creativeInstanceId": "df956c5b-a637-4b06-a5ee-5a9730681be1",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          }
+        }
+      ]
+    },
+    {
+      "campaignId": "39035b94-27b3-43b6-becd-7886044b990b",
+      "logo": {
+        "imageUrl": "2a6a3a8e-3ce6-4a4c-a702-c14e26a55eaa/ec336361-2a85-45f3-ac77-882191d3fa8c.png",
+        "destinationUrl": "https://brave.com/wallet/#zcash",
+        "alt": "ZCash in Brave Wallet - Spend Unstoppable private money. Get Started",
+        "companyName": "ZCash"
+      },
+      "wallpapers": [
+        {
+          "imageUrl": "2a6a3a8e-3ce6-4a4c-a702-c14e26a55eaa/3167ef6d-6286-4c12-a003-04cd3315b702.jpg",
+          "creativeInstanceId": "e13147ce-8955-4c87-a786-dda773716e22",
+          "focalPoint": {
+            "x": 1280,
+            "y": 720
+          }
+        }
+      ]
+    }
+  ]
+}

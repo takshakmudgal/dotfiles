@@ -1,0 +1,26 @@
+2025/09/25-23:41:53.558 a5a Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_lparmy.notion.site_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/25-23:41:53.558 a5a Recovering log #4
+2025/09/25-23:41:53.558 a5a Reusing old log /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_lparmy.notion.site_0.indexeddb.leveldb/000004.log 
+2025/09/25-23:41:53.646 a5c Level-0 table #8: started
+2025/09/25-23:41:53.650 a5c Level-0 table #8: 556 bytes OK
+2025/09/25-23:41:53.658 a5c Delete type=0 #4
+2025/09/25-23:41:53.658 a5c Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/26-01:41:57.471 a5a Level-0 table #10: started
+2025/09/26-01:41:57.473 a5a Level-0 table #10: 249 bytes OK
+2025/09/26-01:41:57.479 a5a Delete type=0 #7
+2025/09/26-01:41:57.479 a5a Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x00\x00\x002\x02\x05\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 215 : 0
+2025/09/26-01:41:57.479 a5a Compacting 1@0 + 1@1 files
+2025/09/26-01:41:57.482 a5a Generated table #11@0: 11 keys, 514 bytes
+2025/09/26-01:41:57.482 a5a Compacted 1@0 + 1@1 files => 514 bytes
+2025/09/26-01:41:57.486 a5a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/26-01:41:57.486 a5a Delete type=2 #8
+2025/09/26-01:41:57.486 a5a Delete type=2 #10
+2025/09/26-01:41:57.486 a5a Manual compaction at level-0 from '\x00\x00\x00\x002\x02\x05\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 215 : 0 .. (end); will stop at (end)
+2025/09/26-01:41:57.486 a5a Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x00\x00\x00\xc9\x1c\x00h\x00t\x00t\x00p\x00s\x00_\x00l\x00p\x00a\x00r\x00m\x00y\x00.\x00n\x00o\x00t\x00i\x00o\x00n\x00.\x00s\x00i\x00t\x00e\x00_\x000\x00@\x001\x14\x00C\x00h\x00r\x00o\x00m\x00e\x009\x009\x00F\x00e\x00a\x00t\x00u\x00r\x00e\x00C\x00h\x00e\x00c\x00k' @ 205 : 0
+2025/09/26-01:41:57.486 a5a Compacting 1@1 + 1@2 files
+2025/09/26-01:41:57.488 a5a Generated table #12@1: 56 keys, 1045 bytes
+2025/09/26-01:41:57.488 a5a Compacted 1@1 + 1@2 files => 1045 bytes
+2025/09/26-01:41:57.492 a5a compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/26-01:41:57.492 a5a Delete type=2 #5
+2025/09/26-01:41:57.492 a5a Delete type=2 #11
+2025/09/26-01:41:57.492 a5a Manual compaction at level-1 from '\x00\x00\x00\x00\xc9\x1c\x00h\x00t\x00t\x00p\x00s\x00_\x00l\x00p\x00a\x00r\x00m\x00y\x00.\x00n\x00o\x00t\x00i\x00o\x00n\x00.\x00s\x00i\x00t\x00e\x00_\x000\x00@\x001\x14\x00C\x00h\x00r\x00o\x00m\x00e\x009\x009\x00F\x00e\x00a\x00t\x00u\x00r\x00e\x00C\x00h\x00e\x00c\x00k' @ 205 : 0 .. (end); will stop at (end)

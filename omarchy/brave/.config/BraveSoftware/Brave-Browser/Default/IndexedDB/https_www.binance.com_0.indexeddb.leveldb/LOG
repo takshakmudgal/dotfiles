@@ -1,0 +1,12 @@
+2025/09/24-23:39:53.319 980 Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.binance.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/24-23:39:53.320 980 Recovering log #19
+2025/09/24-23:39:53.323 980 Reusing old log /home/takshak/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.binance.com_0.indexeddb.leveldb/000019.log 
+2025/09/24-23:39:54.047 986 Level-0 table #24: started
+2025/09/24-23:39:54.076 986 Level-0 table #24: 1714998 bytes OK
+2025/09/24-23:39:54.087 986 Delete type=0 #19
+2025/09/24-23:59:57.040 980 Compacting 1@1 + 1@2 files
+2025/09/24-23:59:57.048 980 Generated table #25@1: 99 keys, 95850 bytes
+2025/09/24-23:59:57.048 980 Compacted 1@1 + 1@2 files => 95850 bytes
+2025/09/24-23:59:57.054 980 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/24-23:59:57.054 980 Delete type=2 #21
+2025/09/24-23:59:57.054 980 Delete type=2 #24

@@ -1,0 +1,21 @@
+2025/09/28-02:47:51.992 5 Reusing MANIFEST /home/takshak/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2025/09/28-02:47:51.995 5 Recovering log #594
+2025/09/28-02:47:52.002 5 Reusing old log /home/takshak/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/000594.log 
+2025/09/28-02:48:52.025 7 Level-0 table #598: started
+2025/09/28-02:48:52.029 7 Level-0 table #598: 33527 bytes OK
+2025/09/28-02:48:52.034 7 Delete type=0 #594
+2025/09/28-02:52:02.474 7 Level-0 table #600: started
+2025/09/28-02:52:02.493 7 Level-0 table #600: 36502 bytes OK
+2025/09/28-02:52:02.527 7 Delete type=0 #597
+2025/09/28-02:52:02.527 7 Compacting 4@0 + 1@1 files
+2025/09/28-02:52:02.559 7 Generated table #601@0: 1167 keys, 708442 bytes
+2025/09/28-02:52:02.559 7 Compacted 4@0 + 1@1 files => 708442 bytes
+2025/09/28-02:52:02.598 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/28-02:52:02.598 7 Delete type=2 #591
+2025/09/28-02:52:02.598 7 Delete type=2 #593
+2025/09/28-02:52:02.598 7 Delete type=2 #595
+2025/09/28-02:52:02.599 7 Delete type=2 #598
+2025/09/28-02:52:02.599 7 Delete type=2 #600
+2025/09/28-02:55:55.266 7 Level-0 table #603: started
+2025/09/28-02:55:55.294 7 Level-0 table #603: 17845 bytes OK
+2025/09/28-02:55:55.303 7 Delete type=0 #599
